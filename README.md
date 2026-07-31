@@ -1,4 +1,4 @@
-# Spostrzegawczo
+# Gra zręcznościowa
 
 Prosta aplikacja Android napisana w Kotlin z Jetpack Compose.
 
